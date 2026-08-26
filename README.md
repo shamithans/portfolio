@@ -1,17 +1,45 @@
-# Shamitha N S — Portfolio V3
+# Shamitha N S — Portfolio
 
-## Files
-- `index.html` — portfolio content and structure
-- `style.css` — design and responsive styling
-- `script.js` — interactions and project case studies
+Welcome to my personal portfolio website.
 
-## Before publishing
-Replace:
-1. `your.email@example.com` with your real email.
-2. LinkedIn `#` with your LinkedIn URL.
-3. The photo placeholder with your photo when available.
-4. Project GitHub links with the exact repository URLs when ready.
-5. Update education details if you want the college/year displayed.
+## About Me
 
-## Run locally
-Open `index.html` with VS Code Live Server.
+I am Shamitha N S, a Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I am interested in Machine Learning, Data Science, Artificial Intelligence, Computer Vision and software development.
+
+## Portfolio
+
+My portfolio showcases my skills, projects, academic work and learning journey in AI, ML and software development.
+
+## Featured Projects
+
+### 1. Explainable Multi-Modal Phishing Detection
+An AI-based cybersecurity project designed to detect phishing using multiple sources of information such as URLs, website visuals and email content.
+
+### 2. Plant Disease Detection
+A deep learning project using Convolutional Neural Networks to identify plant diseases from leaf images.
+
+### 3. Project Management System
+A database-driven application developed using Java Swing and MySQL for managing project-related information.
+
+## Technologies
+
+- Python
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- Computer Vision
+- NLP
+- Java
+- MySQL
+- HTML
+- CSS
+- JavaScript
+
+## Contact
+
+- GitHub: https://github.com/shamithans
+- LinkedIn: https://www.linkedin.com/in/shamitha-n-s-445307286
+
+---
+
+© 2026 Shamitha N S
