@@ -29,29 +29,33 @@ document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
 const projects = {
     phishing: {
         label: "01 / AI SECURITY",
-        title: "Explainable Multi-Modal Phishing Detection",
-        fullTitle: "An Explainable AI-Based Multi-Modal Detection Framework for URL-Based Phishing, Visual Phishing, Quishing, and Smishing Attacks",
-        description: "An explainable multimodal AI framework designed to detect different phishing attacks by combining URL characteristics, website visuals, and email or message content.",
-        tech: "Python · Machine Learning · NLP · Computer Vision",
-        contribution: "Dataset preparation, feature extraction, model development and integration of multimodal phishing detection components.",
+        title: "CyberSentinel – Multimodal Phishing Detection",
+        fullTitle: "Explainable AI-Based Multi-Modal Detection Framework for URL-Based Phishing, Visual Phishing, Quishing, and Smishing Attacks",
+        description: "An intelligent phishing detection framework that identifies URL, visual, QR code, and SMS-based phishing attacks using Machine Learning and explainable AI techniques.",
+        tech: "Python · XGBoost · Random Forest · SHAP · Grad-CAM · FastAPI",
+        contribution: "Dataset preparation, feature extraction, ML model development, explainable AI implementation, and integration of detection modules.",
         link: "https://github.com/shamithans"
     },
-  plant: {
-    label: "02 / COMPUTER VISION",
-    title: "Plant Disease Detection",
-    description: "An Intelligent System for Plant Disease Detection Using Deep Learning..",
-    tech: "Python · TensorFlow · CNN · OpenCV",
-    contribution: "Dataset preparation, CNN model training and frontend work.",
-    link: "https://github.com/Bhoomika29012/plant-diseases"
-  },
-  management: {
-    label: "03 / DATABASE",
-    title: "Project Management System",
-    description: "A database-driven project management application designed with a Java Swing interface and MySQL backend.",
-    tech: "Java · Swing · MySQL · JDBC",
-    contribution: "Database design, Java Swing interface and application integration.",
-    link: "https://github.com/shamithans"
-  }
+
+    iot: {
+        label: "02 / IOT & MACHINE LEARNING",
+        title: "IoT-Based Electrical Fault Detection",
+        fullTitle: "IoT-Based Electrical Fault Detection and Wire Health Prediction System",
+        description: "An ESP32-based intelligent monitoring system that tracks electrical parameters, detects abnormal conditions, and predicts wire health using Machine Learning for preventive maintenance.",
+        tech: "ESP32 · IoT · Machine Learning",
+        contribution: "Development of real-time electrical monitoring and integration of Machine Learning techniques for fault detection and wire health prediction.",
+        link: "https://github.com/shamithans"
+    },
+
+    plant: {
+        label: "03 / COMPUTER VISION",
+        title: "Plant Disease Detection Using Deep Learning",
+        fullTitle: "Plant Disease Detection Using Convolutional Neural Networks (CNN)",
+        description: "A CNN-based deep learning system that classifies plant diseases across 38 disease classes and 14 plant species using the PlantVillage dataset.",
+        tech: "Python · TensorFlow · CNN · OpenCV",
+        contribution: "Dataset preparation, image preprocessing, CNN model training, performance evaluation, and web interface development.",
+        link: "https://github.com/Bhoomika29012/plant-diseases"
+    }
 };
 
 const modal = document.getElementById("projectModal");
